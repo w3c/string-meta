@@ -500,7 +500,7 @@
 <p>A [=language tag=] is more-specific if it contains more subtags.</p>
 
 <aside class="note">
-	<p>Supporting the encoding of more-specific language tags is one reason why the <a href="#language-maps">language maps</a> stucture includes the option of overriding the language tag in the value portion of each entry. The more-specific tags can assist with processing, such as selecting the right voice in a text-to-speech system or the right dictionary when checking spelling.</p>
+	<p>Supporting the encoding of more-specific language tags is one reason why the <a href="#language-maps">language maps</a> structure includes the option of overriding the language tag in the value portion of each entry. The more-specific tags can assist with processing, such as selecting the right voice in a text-to-speech system or the right dictionary when checking spelling.</p>
 </aside>
 
 <div class="req" id="bp-producer-include-rtl-dir">
@@ -1265,7 +1265,7 @@ myDataString:          "978-0-123-4567-X"^^i18n:_ltr          // language-neutra
 
 <p>Note that the last string does not include language information  because it is an internal data value, but <em>does</em> include direction information because strings of this kind <em>must</em> be presented in the LTR order.</p>
 <p>A <a>producer</a> would need to attach the <a>string direction</a> to each string as needed.</p>
-<p>Each <a>consumer</a> should use <a href="#firststrong">first-strong heuristics</a> for those strings that don't use this approach or do not contain <a>string direction</a>. The <a>producer</a> would then only add <a>string direction</a> information if the first-strong approach would otherwise produce the wrong result. This might simplify the management of strings and the amount of data to be transmittted, because the number of strings requiring metadata is relatively small.</p>
+<p>Each <a>consumer</a> should use <a href="#firststrong">first-strong heuristics</a> for those strings that don't use this approach or do not contain <a>string direction</a>. The <a>producer</a> would then only add <a>string direction</a> information if the first-strong approach would otherwise produce the wrong result. This might simplify the management of strings and the amount of data to be transmitted, because the number of strings requiring metadata is relatively small.</p>
 <p>The <a>consumer</a> would look to see whether the string has metadata associated with it, in which case it would set the indicated [=string direction=]. Otherwise, it would use first-strong heuristics to determine the string direction of the string.</p>
 
   </section>
@@ -1310,7 +1310,7 @@ myDataString:          "978-0-123-4567-X"^^i18n:_ltr          // language-neutra
 	
 	<p>Metadata can be supplied without affecting the content itself.</p>
 	<p>Where metadata is unavailable, it can be omitted.</p>
-	<p>Consumers and producers do not have to instrospect the data outside of their normal processing.</p>
+	<p>Consumers and producers do not have to introspect the data outside of their normal processing.</p>
 </section>
 <section>
 	<h5 id="localizable-dictionary-issues">Issues</h5>
